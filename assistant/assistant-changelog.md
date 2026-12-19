@@ -151,3 +151,8 @@
 - Changed: first-run reminder: added "and `/report GITHUB <project>` puts the long file texts on GitHub."
 - Changed: added "## 7. GitHub (only with `GITHUB`)": check `gh auth status` (if missing: 3 setup steps, full Appendix, GitHub skipped); one repo per project, name `<project-slug>-report` or mine, public or private, reused from the Report Plan; only the Appendix files plus a README, in a fresh clone with a noreply author; safety scan and file list before every push, my yes required, never private/, zz Archive/ or .bak; links to the commit, not main; stage links "full text on GitHub" and a short Appendix list; a later run pushes a new commit and updates the links.
 - Why: the Appendix made the report long (A3 alone was four pages), and links to a fixed commit show exactly the version I handed in. Students use this skill too, so it must work, or fall back safely, for someone who never used GitHub.
+
+## 2026-12-19
+- File: .claude/skills/report/SKILL.md
+- Changed: "per file, its name, what it does and its link. No full file texts." → "per file, the file name as the link, then what it does, like `[CLAUDE.md](<link>): the assistant's standing rules ...`. No full file texts."
+- Why: each Appendix line ended with a separate "full text on GitHub" link; I want the file name itself to be the link.

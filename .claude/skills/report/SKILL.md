@@ -215,7 +215,8 @@ Do this after my yes on the plan, before writing the report.
 6. Report: under each long file's heading, the first line is
    `[full text on GitHub](<link>)` instead of the Appendix link; keep the
    2-3 sentences and the excerpt. `## Appendix` becomes a list: one line
-   per file, its name, what it does and its link. No full file texts.
+   per file, the file name as the link, then what it does, like
+   `[CLAUDE.md](<link>): the assistant's standing rules ...`. No full file texts.
 7. A later run with `GITHUB` pushes a new commit to the same repo and
    updates every link to the new commit.
 
