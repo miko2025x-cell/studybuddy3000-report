@@ -202,8 +202,10 @@ steps 3-7 after it, because README.md is a copy of the report.
    skills, the changelog, other long file texts), current text, same
    names and folders as in my vault, and `README.md`: a copy of the
    expanded report, so it opens on the repo page, with a last section
-   `## Files`: one line per file on what it does. Convert only this
-   copy, never my vault notes: each embedded screenshot is copied into
+   `## Files`: one line per file on what it does, and `TLDR.md`: a copy
+   of the concise report, listed in `## Files` with no other link to it.
+   Convert only these copies, never my vault notes: each embedded
+   screenshot is copied into
    `images/` with a name without spaces or brackets, like
    `images/pasted-image-20261215112549.png` or
    `images/pasted-image-20261215112549-part-1.png`; `![[name.png|600]]`
@@ -212,7 +214,9 @@ steps 3-7 after it, because README.md is a copy of the report.
    `[text](#anchor)` as GitHub builds it; a callout becomes plain text;
    links to the long files become relative (`CLAUDE.md`), so they open
    the same commit; the line `Project files on GitHub: <repo link>` is
-   left out. Work in a fresh
+   left out; a blank line goes between lines that would otherwise join
+   into one paragraph on GitHub, such as the name line and the date
+   line. Work in a fresh
    clone in `%TEMP%\report-github\<repo>`, with its git author set to my
    GitHub login and `<id>+<login>@users.noreply.github.com`, so my
    email stays private.
@@ -229,7 +233,8 @@ steps 3-7 after it, because README.md is a copy of the report.
    `https://github.com/<user>/<repo>/blob/<commit>/<path>`, so the report
    shows the version I handed in.
 6. Report: on page 1, under the date, one line
-   `Project files on GitHub: <repo link>`. In my vault report and the
+   `Project files on GitHub: [<repo name>](<repo url>)`, so it is a real
+   link in the PDF. In my vault report and the
    PDF, every file link points to the commit. Under each long file's
    heading, the first line is
    `[full text on GitHub](<link>)` instead of the Appendix link; keep the

@@ -164,3 +164,10 @@
 - Changed (step 4): added "Also open and look at every screenshot in `images/` and list anything private: names other than mine, emails, paths with my user name, other apps or tabs, notifications. If a screenshot is not safe, ask me whether to leave it out."
 - Changed (step 6): added "on page 1, under the date, one line `Project files on GitHub: <repo link>`. In my vault report and the PDF, every file link points to the commit."
 - Why: the repo held only the long files, so a reader on GitHub did not see the report itself. Obsidian syntax does not render on GitHub and spaces in image names break links. Screenshots going public need a visual check, not only a text scan.
+
+## 2026-12-19
+- File: .claude/skills/report/SKILL.md
+- Changed (step 3): "`## Files`: one line per file on what it does. Convert only this copy, never my vault notes: each embedded screenshot is copied into" → "`## Files`: one line per file on what it does, and `TLDR.md`: a copy of the concise report, listed in `## Files` with no other link to it. Convert only these copies, never my vault notes: each embedded screenshot is copied into"
+- Changed (step 3): "the line `Project files on GitHub: <repo link>` is left out." → "... is left out; a blank line goes between lines that would otherwise join into one paragraph on GitHub, such as the name line and the date line."
+- Changed (step 6): "`Project files on GitHub: <repo link>`." → "`Project files on GitHub: [<repo name>](<repo url>)`, so it is a real link in the PDF."
+- Why: the concise report was not on GitHub; on GitHub the name and date lines joined into one line; and the repo line on page 1 of the PDF was plain text, not a link.

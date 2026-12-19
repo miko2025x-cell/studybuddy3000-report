@@ -1,6 +1,7 @@
 # StudyBuddy3000: Project Report
 
 Name: Mati
+
 2026-12-19
 
 ![StudyBuddy3000](images/pasted-image-20261217165519.png)
@@ -65,6 +66,7 @@ I let Claude write `assistant/about-me.md` from my Learning Profile in Manual mo
 Claude's answer in a new session, with `about-me.md` open on the right:
 
 ![It names security, demo first and 6 evening hours from my file.](images/pasted-image-20261214153356.png)
+
 *It names security, demo first and 6 evening hours from my file.*
 
 ## 3. Instructions
@@ -112,6 +114,7 @@ When I ask a question, answer it first. Let me try first only in a quiz or when 
 In a new chat, without naming a file, Claude lists the four files it loaded:
 
 ![It names CLAUDE.md, about-me, how-i-learn and course-map unprompted.](images/pasted-image-20261215112027.png)
+
 *It names CLAUDE.md, about-me, how-i-learn and course-map unprompted.*
 
 ## 4. Skills
@@ -166,6 +169,7 @@ the standing rules say, and tell me you did.
 A run of `/explain temperature`, with the skill file open on the right:
 
 ![Command first, a SOC log-line example, a check question at the end.](images/pasted-image-20261215172252.png)
+
 *Command first, a SOC log-line example, a check question at the end.*
 
 ## 5. Studying and adapting
@@ -183,6 +187,7 @@ My `/explain context window` answer was too long, so I ran `/improve` three time
 My `/explain context window` answer before the changes:
 
 ![Too long: four paragraphs and a check question.](images/pasted-image-20261219114624.png)
+
 *Too long: four paragraphs and a check question.*
 
 ### The change as Claude proposed it
@@ -190,6 +195,7 @@ My `/explain context window` answer before the changes:
 Round 2: Claude finds the one file, shows old and new text and waits for my yes:
 
 ![/improve proposes counting code blocks and counting before sending.](images/pasted-image-20261216170000.png)
+
 */improve proposes counting code blocks and counting before sending.*
 
 ### The new answer
@@ -197,6 +203,7 @@ Round 2: Claude finds the one file, shows old and new text and waits for my yes:
 The same question after the changes:
 
 ![Shorter, with sources, a SOC example and one check question.](images/pasted-image-20261219114903.png)
+
 *Shorter, with sources, a SOC example and one check question.*
 
 My test set, before (Start) and after (End) the changes:
@@ -222,7 +229,7 @@ Beyond what the course suggested, I gave my assistant a job of my own: turning m
 
 ### What I did
 
-I built the `/report` skill with Claude, ran it on this project and changed it after each run; my changelog records 19 changes to the skill and its scripts. It now also makes the PDF and puts the long file texts on GitHub.
+I built the `/report` skill with Claude, ran it on this project and changed it after each run; my changelog records 22 changes to the skill and its scripts. It now also makes the PDF and puts the long file texts on GitHub.
 
 ### Task sentence
 
@@ -250,11 +257,13 @@ disable-model-invocation: true
 I ran `/report PDF GITHUB studdy buddy` on this project; it found my notes and drafted a plan first:
 
 ![It finds the project file and PR notes, then shows the plan.](images/pasted-image-20261219115010.png)
+
 *It finds the project file and PR notes, then shows the plan.*
 
 At the end it lists what is still missing before export:
 
 ![Layout gaps and open todos, with the steps in the Report Plan.](images/pasted-image-20261219115058.png)
+
 *Layout gaps and open todos, with the steps in the Report Plan.*
 
 ### Judgment
@@ -326,4 +335,5 @@ The long files, at the version I handed in:
 - [.claude/skills/explain/SKILL.md](.claude/skills/explain/SKILL.md): the /explain skill, which explains a topic in my style with one example and a check question.
 - [.claude/skills/report/SKILL.md](.claude/skills/report/SKILL.md): the /report skill, which builds this report from the notes in my vault.
 - [assistant/assistant-changelog.md](assistant/assistant-changelog.md): every change to my assistant files and skills, with what changed and why.
+- [TLDR.md](TLDR.md): the one-page concise version of this report.
 - `images/`: the screenshots in this report.
