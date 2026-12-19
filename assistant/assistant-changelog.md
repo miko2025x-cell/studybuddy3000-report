@@ -156,3 +156,11 @@
 - File: .claude/skills/report/SKILL.md
 - Changed: "per file, its name, what it does and its link. No full file texts." → "per file, the file name as the link, then what it does, like `[CLAUDE.md](<link>): the assistant's standing rules ...`. No full file texts."
 - Why: each Appendix line ended with a separate "full text on GitHub" link; I want the file name itself to be the link.
+
+## 2026-12-19
+- File: .claude/skills/report/SKILL.md
+- Changed: "Do this after my yes on the plan, before writing the report." → "Do this after my yes on the plan: steps 1-2 before writing the report, steps 3-7 after it, because README.md is a copy of the report."
+- Changed (step 3): "plus a short `README.md`: the project title and one line per file on what it does." → "and `README.md`: a copy of the expanded report, so it opens on the repo page, with a last section `## Files` ... Convert only this copy, never my vault notes: screenshots copied into `images/` with names without spaces or brackets (`images/pasted-image-20261215112549.png`); `![[name.png|600]]` → `![caption](images/<new name>)` with the caption again in italics; `[[#Heading|text]]` → `[text](#anchor)`; callouts → plain text; long-file links relative; the line `Project files on GitHub` left out."
+- Changed (step 4): added "Also open and look at every screenshot in `images/` and list anything private: names other than mine, emails, paths with my user name, other apps or tabs, notifications. If a screenshot is not safe, ask me whether to leave it out."
+- Changed (step 6): added "on page 1, under the date, one line `Project files on GitHub: <repo link>`. In my vault report and the PDF, every file link points to the commit."
+- Why: the repo held only the long files, so a reader on GitHub did not see the report itself. Obsidian syntax does not render on GitHub and spaces in image names break links. Screenshots going public need a visual check, not only a text scan.

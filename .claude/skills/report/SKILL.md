@@ -183,7 +183,8 @@ instead of pasting it. Remind me to check screenshots myself.
 
 ## 7. GitHub (only with `GITHUB`)
 
-Do this after my yes on the plan, before writing the report.
+Do this after my yes on the plan: steps 1-2 before writing the report,
+steps 3-7 after it, because README.md is a copy of the report.
 1. Check: run `gh auth status`. If gh is missing or not logged in, show
    me 3 steps: `winget install --id GitHub.cli` (and
    `winget install --id Git.Git` if `git` is missing too), then
@@ -197,22 +198,40 @@ Do this after my yes on the plan, before writing the report.
    private (private links open only for me, not for a teacher). Create
    it with `gh repo create`, and write its URL at the top of the Report
    Plan.
-3. Files: only the files whose full text goes to the Appendix (CLAUDE.md,
+3. Files: the files whose full text goes to the Appendix (CLAUDE.md,
    skills, the changelog, other long file texts), current text, same
-   names and folders as in my vault, plus a short `README.md`: the
-   project title and one line per file on what it does. Work in a fresh
+   names and folders as in my vault, and `README.md`: a copy of the
+   expanded report, so it opens on the repo page, with a last section
+   `## Files`: one line per file on what it does. Convert only this
+   copy, never my vault notes: each embedded screenshot is copied into
+   `images/` with a name without spaces or brackets, like
+   `images/pasted-image-20261215112549.png` or
+   `images/pasted-image-20261215112549-part-1.png`; `![[name.png|600]]`
+   becomes `![caption](images/<new name>)` with the caption again in
+   italics on the next line, as in the PDF; `[[#Heading|text]]` becomes
+   `[text](#anchor)` as GitHub builds it; a callout becomes plain text;
+   links to the long files become relative (`CLAUDE.md`), so they open
+   the same commit; the line `Project files on GitHub: <repo link>` is
+   left out. Work in a fresh
    clone in `%TEMP%\report-github\<repo>`, with its git author set to my
    GitHub login and `<id>+<login>@users.noreply.github.com`, so my
    email stays private.
 4. Safety before every push: scan every file for passwords, keys,
    tokens, email addresses, phone numbers, real names other than mine
-   and paths with my user name. Show me what you found and the full file
-   list, then wait for my yes. Never push without it. Never push
+   and paths with my user name. Also open and look at every screenshot
+   in `images/` and list anything private: names other than mine,
+   emails, paths with my user name, other apps or tabs, notifications.
+   If a screenshot is not safe, ask me whether to leave it out. Show me
+   what you found and the full file list, then wait for my yes. Never
+   push without it. Never push
    anything from `private/`, `zz Archive/` or a `.bak` file.
 5. Push, take the commit hash, and link to it, not to main:
    `https://github.com/<user>/<repo>/blob/<commit>/<path>`, so the report
    shows the version I handed in.
-6. Report: under each long file's heading, the first line is
+6. Report: on page 1, under the date, one line
+   `Project files on GitHub: <repo link>`. In my vault report and the
+   PDF, every file link points to the commit. Under each long file's
+   heading, the first line is
    `[full text on GitHub](<link>)` instead of the Appendix link; keep the
    2-3 sentences and the excerpt. `## Appendix` becomes a list: one line
    per file, the file name as the link, then what it does, like
